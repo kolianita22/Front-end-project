@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Vertical Navbar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link type="text/css" rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Google+Sans+Text:400&amp;text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&amp;lang=en">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css?family=PT+Mono%7cPT+Serif:400,400i%7cLato:100,300,400,700,800,900"
+    rel="stylesheet">
+  <link href='https://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+  <link type="text/css" rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&amp;lang=en">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      position: relative;
+    }
+
+    .navbar-vertical {
+      height: 100vh;
+      width: 80px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: #343a40;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 0;
+    }
+
+    .navbar-vertical .nav-link {
+      color: white;
+      margin: 1rem 0;
+      text-align: center;
+    }
+
+    .navbar-vertical .nav-link.active {
+      background-color: #495057;
+      border-radius: 5px;
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+    }
+
+    main {
+      margin-left: 100px;
+
+    }
+    button{
+      gap: 10px;
+      background-color: transparent;
+      border: none;
+      color: #6f4e37;
+      font-size: 1.2rem;
+      cursor: pointer;
+
+    }
+
+    section {
+      padding: 50px 0;
+      border-bottom: 1px solid #ccc;
+    }
+  </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarExample" data-bs-offset="100" tabindex="0">
+  <!-- Vertical Navbar -->
+  <nav id="navbarExample" class="navbar navbar-dark navbar-vertical bg-dark">
+    <!-- Top: Café Logo -->
+    <div>
+      <a class="navbar-brand" href="#">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/cafe.png" alt="Cafe Logo" class="logo" />
+      </a>
+    </div>
+
+    <!-- Middle: Toggler for offcanvas (mobile use) -->
+    <div class="d-md-none">
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <!-- Offcanvas Navigation (for mobile) -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNav">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+       
+        <a class="nav-link" href="#section2">Menu</a>
+        <a class="nav-link" href="#section3">About</a>
+        <a class="nav-link" href="#section4">Contact</a>
+      </div>
+    </div>
+
+    <!-- Desktop Nav Links -->
+    <div class="d-none d-md-flex flex-column align-items-center">
+     
+      <a class="nav-link fa-lg" href="#section2">📋</a>
+      <a class="nav-link fa-lg" href="#section3">ℹ️</a>
+      <a class="nav-link fa-lg" href="#section4">📞</a>
+    </div>
+
+    <!-- Bottom: Twitter Icon -->
+    <div>
+      <a href="https://twitter.com" target="_blank" class="nav-link">
+        <i class="fab fa-twitter fa-lg"></i>
+      </a>
+
+
+
+      <a href="#" class="nav-link"><i class="fab fa-facebook-f fa-lg"></i></a>
+      <a href="#" class="nav-link"><i class="fab fa-instagram fa-lg"></i></a>
+    </div>
+
+  </nav>
+  <!-- Hero Section with Café Image -->
+
+  <header class="hero-section text-white d-flex align-items-center justify-content-center">
+  
+    <div class="overflow-hidden" data-aos="fade-up">
+      <h1 style="font-size:100px;
+      -webkit-text-fill-color: transparent;
+      -webkit-text-stroke: 2px #150909;line-height: 135%;
+      font-weight: 700;    letter-spacing: 5px;">Swaad Sip</h1>
+      <h1>Laugh Dream Clap</h1>
+      <h1>Share Forgive</h1>
+      <h1>Celebrate Love
+      </h1>
+
+  </header>
+
+  <main>
+    
+    <section id="section2" class="menu-section py-5 bg-light">
+
+      <div class="container">
+        <div class="row align-items-start">
+          <div class="col-md-4 " data-aos="fade-up" data-aos-duration="300">
+
+            <img src="img/cofee.jpeg" alt="Coffee cup" class="img-fluid rounded shadow " />
+          </div>
+
+          <div class="col-md-8">
+            <h2 class="mb-4 text-center text-decoration-underline">Our Menu</h2>
+            <div class="row mt-4">
+              <!-- Coffee List -->
+              <div class="col-md-6">
+                <h4 class="text-center">☕ Coffee</h4>
+                <ul class="list-unstyled mb-3">
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Espresso" data-price="₹80"
+                    data-img="img/espresso.jpeg" data-ingredients="Ground coffee beans, hot water"><button>Espresso</button></li>
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Cappuccino" data-price="	₹120"
+                    data-img="img/cappuccino.jpeg" data-ingredients="Espresso, steamed milk, milk foam"><button>Cappuccino</button></li>
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Latte" data-price="₹130"
+                    data-img="img/Latte.jpeg" data-ingredients="Espresso, steamed milk"><button>Latte</button></li>
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Mocha" data-price="₹150"
+                    data-img="img/Mocha.jpeg" data-ingredients="Espresso, chocolate, milk, whipped cream"><button>Mocha</button></li>
+                </ul>
+              </div>
+
+              <!-- Tea List -->
+              <div class="col-md-6">
+                <h4 class="text-center">🍵 Tea</h4>
+                <ul class="list-unstyled mb-5">
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Green Tea" data-price="₹60"
+                    data-img="img/greentea.jpeg" data-ingredients="Green tea leaves, hot water"><button>Green Tea</button></li>
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Black Tea" data-price="₹50"
+                    data-img="img/blacktea.jpeg" data-ingredients="Black tea leaves, hot water"><button>Black Tea</button></li>
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Herbal Tea" data-price="₹70"
+                    data-img="img/herbaltea.jpeg" data-ingredients="Herbs, dried flowers, hot water"><button>Herbal Tea</button></li>
+                  <li class="menu-item fw-bold d-flex justify-content-center" data-name="Chai Latte" data-price="₹100"
+                    data-img="img/chailatte.jpeg" data-ingredients="Black tea, spices, milk, sugar"><button>Chai Latte</button></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Display Area -->
+            <div id="itemDisplay" class="text-center mt-5" style="display: none;">
+              <img id="itemImg" src="" alt="" class="img-fluid rounded shadow mb-3" style="max-width: 300px;">
+              <h4 id="itemName" class="fw-bold"></h4>
+              <p id="itemPrice" class="text-muted fs-5 mb-1"></p>
+              <p id="itemIngredients" class="fst-italic small">
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section3" class="about-section py-7 bg-light">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-12 text-center">
+            <h2 class="mb-3">About Us</h2>
+            <p class="lead">
+              Good food, good coffee and good service in a consistent fashion.
+              <br />
+              We take pride in the food we serve you, in the coffee we brew,
+              and in the way we welcome you and look after you.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <img src="img/cafe-03.jpg" alt="Food 1" class="img-fluid rounded shadow" />
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <img src="img/cafe-02.jpg" alt="Food 2" class="img-fluid rounded shadow" />
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <img src="img/cafe-01.jpg" alt="Coffee" class="img-fluid rounded shadow" />
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <img src="img/cafe-04.jpg" alt="Tea" class="img-fluid rounded shadow" />
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row justify-content-center mt-6">
+          <div class="col-lg-10 text-center">
+            <p class="mt-5 fst-italic text-muted">
+              From thrift furniture and vintage dinnerware, to found objects
+              and unfinished concrete walls, our café is filled with things
+              that tell many a great story. <br />
+              With new meaning and purpose, these represent what we always
+              want <strong>Anavi Café</strong> to be – a place where we
+              bring out the sparrowness in each other.
+            </p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center g-4">
+          <div class="col-sm-6 col-lg-3">
+            <img src="img/cafe-05.jpg" alt="Food 1" class="img-fluid rounded shadow" />
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <img src="img/cafe-06.jpg" alt="Food 2" class="img-fluid rounded shadow" />
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <img src="img/cafe-07.jpg" alt="Coffee" class="img-fluid rounded shadow" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-0" id="cafeBigImage">
+      <div class="container-fluid px-0">
+        <img class="img-fluid" src="img/cafe-11.jpg" alt="">
+      </div><!-- end of .container-->
+    </section>
+
+
+    <section id="section4" class="py-5 bg-light">
+      <div class="container">
+        <h1 class="text-center mb-5">This Way to Cafe</h1>
+        <div class="row">
+          <!-- Left Column: Contact Details -->
+          <div class="col-md-6 mb-4">
+            <h4 class="mb-3">Contact Information</h4>
+            <p><i class="fas fa-map-marker-alt me-2 text-dark"></i> 123 Cafe Street, Jalgaon, MH 425001</p>
+            <p><i class="fas fa-phone me-2 text-dark"></i> +91 98765 43210</p>
+            <p><i class="fas fa-envelope me-2 text-dark"></i> contact@cafeexample.com</p>
+            <p><i class="fas fa-clock me-2 text-dark"></i> Mon - Sun: 9:00 AM - 9:00 PM</p>
+           
+          </div>
+    
+          <!-- Right Column: Contact Form -->
+          <div class="col-md-6">
+            <form>
+              <!-- Name -->
+              <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Your Name" required>
+              </div>
+              <!-- Phone -->
+              <div class="mb-3">
+                <input type="tel" class="form-control" placeholder="Phone Number" required>
+              </div>
+              <!-- Message -->
+              <div class="mb-3">
+                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+              </div>
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-dark w-100 text-uppercase fw-semibold">
+                Send <i class="fas fa-paper-plane ms-2"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+  </main>
+  <footer class="bg-dark text-light pt-3 pb-3">
+    <div class="container ">
+      <div class="row ">
+    
+
+        <!-- Copyright -->
+        <div class="text-center mt-3 small">
+          &copy; 2025 Café. All rights reserved.
+        </div>
+      </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+  <script>
+    var owl = $('.owl-carousel');
+    owl.owlCarousel({
+      items: 4,
+      loop: true,
+      margin: 10,
+      autoplay: true,
+      autoplayTimeout: 1000,
+      autoplayHoverPause: true
+    });
+    $('.play').on('click', function () {
+      owl.trigger('play.owl.autoplay', [1000])
+    })
+    $('.stop').on('click', function () {
+      owl.trigger('stop.owl.autoplay')
+    })
+  </script>
+</body>
+
+
+
+
+</html>
