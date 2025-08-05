@@ -1,0 +1,40 @@
+:root{
+  --font-sans-serif: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  --monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+h1{
+  font-family: var(--font-sans-serif);
+
+}
+h1,.h1 {
+  font-size: calc(1.4407rem + 2.2884vw)
+}
+
+@media(min-width: 1200px) {
+  h1,.h1 {
+      font-size:3.157rem
+  }
+}
+
+.hero-section {
+    background: url('img/header-cafe.jpg') center center / cover no-repeat;
+    height: 100vh;
+    padding: 0 1rem;
+    
+   
+  }
+  
+  .about-section img {
+    transition: transform 0.3s ease;
+  }
+  .about-section img:hover {
+    transform: scale(1.03);
+  }
+  .menu-section ul li {
+    transition: background-color 0.3s;
+  }
+  .menu-section ul li:hover {
+    background-color: #f8f9fa;
+  }
+  
+  
